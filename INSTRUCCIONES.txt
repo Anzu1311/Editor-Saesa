@@ -1,0 +1,20 @@
+REQUISITOS SAESA - EXE PORTABLE
+
+Este paquete ya viene listo para compilar el ejecutable portable.
+
+OPCION 1 - WINDOWS LOCAL
+1. Instalar Node.js
+2. Abrir esta carpeta
+3. Ejecutar:
+   COMPILAR_EXE_PORTABLE.bat
+
+OPCION 2 - GITHUB ACTIONS
+1. Crear repositorio GitHub
+2. Subir todos los archivos
+3. Entrar a Actions
+4. Ejecutar:
+   Compilar EXE portable
+5. Descargar el artifact generado
+
+El ejecutable final quedará en:
+dist/Requisitos-SAESA-Portable.exe
